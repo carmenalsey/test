@@ -1,1 +1,1 @@
-window.HYLOOKS_CMS_API = "https://blackvid-cms-api.celosiarae26.workers.dev";
+window.HYLOOKS_CMS_API = "https://blackvids.celosiarae26.workers.dev";
