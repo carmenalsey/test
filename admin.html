@@ -23,7 +23,6 @@
     }
 
     * { box-sizing: border-box; }
-
     html { color-scheme: dark; }
 
     body {
@@ -36,12 +35,10 @@
     }
 
     a { color: inherit; text-decoration: none; }
-
     button, input, textarea {
       font: inherit;
       -webkit-tap-highlight-color: transparent;
     }
-
     button { cursor: pointer; }
     [hidden] { display: none !important; }
 
@@ -103,7 +100,6 @@
       font-size: 14px;
       transition: color 0.2s ease;
     }
-
     .back-link:hover { color: var(--bv-text); }
 
     .admin-page {
@@ -473,29 +469,13 @@
 
         <form id="videoForm">
           <label for="title">Video Title</label>
-          <input
-            id="title"
-            type="text"
-            placeholder="Video title"
-            required
-          >
+          <input id="title" type="text" placeholder="Video title" required>
 
           <label for="videyUrl">Video URL</label>
-          <input
-            id="videyUrl"
-            type="url"
-            placeholder="https://example.com/video.mp4"
-            required
-          >
+          <input id="videyUrl" type="url" placeholder="https://example.com/video.mp4" required>
 
           <label for="views">Views</label>
-          <input
-            id="views"
-            type="text"
-            placeholder="Otomatis: 50K–900K"
-            readonly
-            required
-          >
+          <input id="views" type="text" placeholder="Otomatis: 50K–900K" readonly required>
 
           <label for="duration">Duration (otomatis atau manual, contoh 12:35)</label>
           <input
@@ -508,12 +488,7 @@
           >
 
           <label for="thumbnail">Thumbnail (WEBP/JPG/PNG)</label>
-          <input
-            id="thumbnail"
-            type="file"
-            accept="image/*"
-            required
-          >
+          <input id="thumbnail" type="file" accept="image/*" required>
 
           <div id="thumbPreview" class="thumb-preview"></div>
 
@@ -523,8 +498,11 @@
             type="password"
             autocomplete="current-password"
             placeholder="Masukkan password CMS"
-            required
+            aria-describedby="passwordHelp"
           >
+          <small id="passwordHelp" style="margin-top:6px;color:var(--bv-muted);">
+            Password hanya diingat selama halaman ini terbuka.
+          </small>
 
           <button type="submit" class="save-btn">
             Generate Video JSON
